@@ -4,6 +4,6 @@ This is a general physical law derived from empirical observations by what [Isaa
 
 The equation for universal gravitation thus takes the form:
 
-[]
+[particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/newton-forula.jpeg)
 
 where F is the gravitational force acting between two objects, m1 and m2 are the masses of the objects, r is the distance between the centers of their masses, and G is the gravitational constant.
