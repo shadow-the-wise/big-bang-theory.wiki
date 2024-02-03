@@ -1,13 +1,5 @@
 Modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale.
 
-## Atomic and nuclear
-
-Atomic and nuclear physics study matter on the smallest scale at which [chemical elements](https://en.wikipedia.org/wiki/Chemical_element) can be identified. 
-
-## Elementary particles
-
-The physics of elementary particles is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
-
 ## Classical mechanics and Quantum Theory
 
 The two chief theories of modern physics present a different picture of the concepts of space, time, and matter from that presented by classical physics. 
@@ -27,6 +19,14 @@ The theory of relativity is concerned with the description of phenomena that tak
 ## Special theory of relativity
 
 The special theory of relativity is concerned with motion in the absence of gravitational fields and the [general theory of relativity](https://en.wikipedia.org/wiki/General_relativity) with motion and its connection with [gravitation](https://en.wikipedia.org/wiki/Gravitation). Both quantum theory and the theory of relativity find applications in many areas of modern physics
+
+###  Atomic and nuclear
+
+Atomic and nuclear physics study matter on the smallest scale at which [chemical elements](https://en.wikipedia.org/wiki/Chemical_element) can be identified. 
+
+###  Elementary particles
+
+The physics of elementary particles is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
 
 ### Fundamental concepts in modern physics
 
