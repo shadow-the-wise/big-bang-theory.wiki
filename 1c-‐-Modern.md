@@ -1,10 +1,10 @@
 Modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale.
 
-## atomic and nuclear
+## Atomic and nuclear
 
 Atomic and nuclear physics study matter on the smallest scale at which [chemical elements](https://en.wikipedia.org/wiki/Chemical_element) can be identified. 
 
-## The physics of elementary particles
+## Elementary particles
 
 The physics of elementary particles is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
 
