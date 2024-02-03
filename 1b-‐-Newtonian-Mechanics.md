@@ -55,3 +55,9 @@ where the frequency `w` is equal to ![newton](https://github.com/shadow-the-wise
 and the constants `A` and `B` can be calculated knowing, for example, the position and velocity the body has at a given time, like `t` = `0`
 
 One reason that the harmonic oscillator is a conceptually important example is that it is good approximation for many systems near a stable mechanical equilibrium. For example, a [pendulum](https://en.wikipedia.org/wiki/Pendulum) has a stable equilibrium in the vertical position: if motionless there, it will remain there, and if pushed slightly, it will swing back and forth. Neglecting air resistance and friction in the pivot, the force upon the pendulum is gravity, and Newton's second law becomes
+
+where `L` is the length of the pendulum and `θ` is its angle from the vertical. When the angle `θ is small, the [sine](https://en.wikipedia.org/wiki/Sine_and_cosine) of `θ is nearly equal to `θ` [Taylor serie](https://en.wikipedia.org/wiki/Taylor_series)), and so this expression simplifies to the equation for a simple harmonic oscillator with.
+
+![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-03.svg)
+
+A harmonic oscillator can be damped, often by friction or viscous drag, in which case energy bleeds out of the oscillator and the amplitude of the oscillations decreases over time. Also, a harmonic oscillator can be driven by an applied force, which can lead to the phenomenon of [resonance](https://en.wikipedia.org/wiki/Resonance).[[40]](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion#cite_note-52)
