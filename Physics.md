@@ -18,7 +18,13 @@ The discovery of laws in thermodynamics, chemistry, and electromagnetics resulte
 
 ## Modern
 
-Classical physics is generally concerned with matter and energy on the normal scale of observation, while much of modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale. For example, [atomic](https://en.wikipedia.org/wiki/Atomic_physics) and [nuclear physics](https://en.wikipedia.org/wiki/Nuclear_physics) study matter on the smallest scale at which [chemical elements](https://en.wikipedia.org/wiki/Chemical_element) can be identified. The [physics of elementary particles](https://en.wikipedia.org/wiki/Particle_physics) is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
+Modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale. For example, 
+- [atomic](https://en.wikipedia.org/wiki/Atomic_physics)
+- [nuclear physics](https://en.wikipedia.org/wiki/Nuclear_physics) 
+
+Atomic and nuclear physics study matter on the smallest scale at which [chemical elements](https://en.wikipedia.org/wiki/Chemical_element) can be identified. 
+
+The [physics of elementary particles](https://en.wikipedia.org/wiki/Particle_physics) is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
 
 The two chief theories of modern physics present a different picture of the concepts of space, time, and matter from that presented by classical physics. 
 
