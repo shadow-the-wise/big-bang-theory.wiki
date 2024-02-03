@@ -3,8 +3,33 @@ The study of the behavior of massive bodies using Newton's laws is known as Newt
 
 ## Uniformly accelerated motion
 
+If a body falls from rest near the surface of the Earth, then in the absence of air resistance, it will accelerate at a constant rate. This is known as [free fall](https://en.wikipedia.org/wiki/Free_fall). The speed attained during free fall is proportional to the elapsed time, and the distance traveled is proportional to the square of the elapsed time.[[33]](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion#cite_note-43) Importantly, the acceleration is the same for all bodies, independently of their mass. This follows from combining Newton's second law of motion with his [law of universal gravitation](https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation). The latter states that the magnitude of the gravitational force from the Earth upon the body is
+
 ![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion.svg)
 
+where 
+
+`m` is the mass of the falling body, 
+
+`M` is the mass of the Earth, 
+
+`G` is Newton's constant, and 
+
+`r` is the distance from the center of the Earth to the body's location, which is very nearly the radius of the Earth. Setting this equal to 
+
+`ma`, the body's mass 
+
+`m` cancels from both sides of the equation, leaving an acceleration that depends upon 
+
+`G`, 
+
+`M`, and 
+
+`r`, and 
+
+`r` can be taken to be constant. This particular value of acceleration is typically denoted 
+
+`g`:
 ![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-2.svg)
 
 ##  Uniform circular motion
