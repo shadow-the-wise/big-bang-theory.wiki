@@ -1,10 +1,12 @@
-Modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale. For example, 
-- [atomic](https://en.wikipedia.org/wiki/Atomic_physics)
-- [nuclear physics](https://en.wikipedia.org/wiki/Nuclear_physics) 
+Modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale. For 
+
+## atomic and nuclear
 
 Atomic and nuclear physics study matter on the smallest scale at which [chemical elements](https://en.wikipedia.org/wiki/Chemical_element) can be identified. 
 
-The [physics of elementary particles](https://en.wikipedia.org/wiki/Particle_physics) is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
+## The physics of elementary particles
+
+The physics of elementary particles is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
 
 The two chief theories of modern physics present a different picture of the concepts of space, time, and matter from that presented by classical physics. 
 
@@ -24,7 +26,20 @@ The theory of relativity is concerned with the description of phenomena that tak
 
 The special theory of relativity is concerned with motion in the absence of gravitational fields and the [general theory of relativity](https://en.wikipedia.org/wiki/General_relativity) with motion and its connection with [gravitation](https://en.wikipedia.org/wiki/Gravitation). Both quantum theory and the theory of relativity find applications in many areas of modern physics
 
-### Beginings
+### Fundamental concepts in modern physics
+
+- [Causality](https://en.wikipedia.org/wiki/Causality_(physics))
+- [Covariance](https://en.wikipedia.org/wiki/Principle_of_covariance)
+- [Action](https://en.wikipedia.org/wiki/Action_(physics))
+- [Physical field](https://en.wikipedia.org/wiki/Physical_field)
+- [Symmetry](https://en.wikipedia.org/wiki/Symmetry_(physics))
+- [Physical interaction](https://en.wikipedia.org/wiki/Physical_interaction)
+- [Statistical ensemble](https://en.wikipedia.org/wiki/Statistical_ensemble)
+- [Quantum](https://en.wikipedia.org/wiki/Quantum)
+- [Wave](https://en.wikipedia.org/wiki/Wave)
+- [Particle](https://en.wikipedia.org/wiki/Particle)
+
+### Beginnings
 
 [Modern physics](https://en.wikipedia.org/wiki/Modern_physics) began in the early 20th century with the work of [Max Planck](https://en.wikipedia.org/wiki/Max_Planck) in quantum theory and [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein)'s theory of relativity. Both of these theories came about due to inaccuracies in classical mechanics in certain situations. [Classical mechanics](https://en.wikipedia.org/wiki/Classical_mechanics) predicted that the [speed of light](https://en.wikipedia.org/wiki/Speed_of_light) depends on the motion of the observer, which could not be resolved with the constant speed predicted by [Maxwell's equations](https://en.wikipedia.org/wiki/Maxwell%27s_equations) of electromagnetism. This discrepancy was corrected by Einstein's theory of [special relativity](https://en.wikipedia.org/wiki/Special_relativity), which replaced classical mechanics for fast-moving bodies and allowed for a constant speed of light.
 
