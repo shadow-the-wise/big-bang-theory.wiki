@@ -45,9 +45,11 @@ Therefore, the mass of a body can be calculated from observations of another bod
 Consider a body of mass `m` able to move along the `x` axis, and suppose an equilibrium point exists at the position = `x=0`. That is, at 
 = `x=0`, the net force upon the body is the zero vector, and by Newton's second law, the body will not accelerate. If the force upon the body is proportional to the displacement from the equilibrium point, and directed to the equilibrium point, then the body will perform [simple harmonic motion](https://en.wikipedia.org/wiki/Simple_harmonic_motion). Writing the force as `F= -kx`, Newton's second law becomes.
 
+![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion.svg)
 
 This differential equation has the solution
 
+![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-02.svg)
 
 where the frequency `w` is equal to and the constants `A` and `B` can be calculated knowing, for example, the position and velocity the body has at a given time, like `t` = `0`
 
