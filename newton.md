@@ -39,3 +39,7 @@ The change of motion of an object is proportional to the force impressed; and is
 ### Newton's third law
 
 To every action, there is always opposed an equal reaction; or, the mutual actions of two bodies upon each other are always equal, and directed to contrary parts.
+
+## Newtonian mechanics
+
+The study of the behavior of massive bodies using Newton's laws is known as Newtonian mechanics
