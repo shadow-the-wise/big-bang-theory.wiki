@@ -51,6 +51,8 @@ This differential equation has the solution
 
 ![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-02.svg)
 
-where the frequency `w` is equal to and the constants `A` and `B` can be calculated knowing, for example, the position and velocity the body has at a given time, like `t` = `0`
+where the frequency `w` is equal to ![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-3.svg)
+
+and the constants `A` and `B` can be calculated knowing, for example, the position and velocity the body has at a given time, like `t` = `0`
 
 One reason that the harmonic oscillator is a conceptually important example is that it is good approximation for many systems near a stable mechanical equilibrium. For example, a [pendulum](https://en.wikipedia.org/wiki/Pendulum) has a stable equilibrium in the vertical position: if motionless there, it will remain there, and if pushed slightly, it will swing back and forth. Neglecting air resistance and friction in the pivot, the force upon the pendulum is gravity, and Newton's second law becomes
