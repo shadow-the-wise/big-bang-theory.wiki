@@ -9,6 +9,9 @@ Most of the mass of a proton or neutron is the result of the strong interaction 
 
 ## the weak force
 
+In nuclear physics and particle physics, the weak interaction, which is also often called as the weak force or weak nuclear force, is one of the four known fundamental interactions, with the others being electromagnetism, the strong interaction , and gravitation. It is the mechanism of interaction between [subatomic particles] that is responsible for the radioactive decay of atoms: The weak interaction participates in [nuclear fission] and [nuclear fusion]. The theory describing its behaviour and effects is sometimes called quantum flavourdynamics (QFD); however, the term QFD is rarely used, because the weak force is better understood by electroweak theory (EWT).
+
+The effective range of the weak force is limited to subatomic distances and is less than the diameter of a proton
 ## the electromagnetic force
 
 In physics, electromagnetism is an interaction that occurs between [particles] with [electric charge] via [electromagnetic fields]. The electromagnetic force is one of the four fundamental forces of nature. It is the dominant force in the interactions of atoms and molecules. Electromagnetism can be thought of as a combination of electrostatics and magnetism, two distinct but closely intertwined phenomena. Electromagnetic forces occur between any two charged particles. Electric forces cause an attraction between particles with opposite charges and repulsion between particles with the same charge, while magnetism is an interaction that occurs between charged particles in relative motion. These two forces are described in terms of electromagnetic fields. Macroscopic charged objects are described in terms of Coulomb's law for electricity, Ampère's force law for magnetism; the Lorentz force describes microscopic charged particles.
