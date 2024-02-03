@@ -31,11 +31,11 @@ Classical mechanics is a physical theory describing the motion of macroscopic ob
 
 quantum theory is concerned with the discrete nature of many phenomena at the atomic and subatomic level and with the complementary aspects of particles and waves in the description of such phenomena. 
 
-### The theory of relativity
+### Theory of relativity
 
 The theory of relativity is concerned with the description of phenomena that take place in a [frame of reference](https://en.wikipedia.org/wiki/Frame_of_reference) that is in motion with respect to an observer; 
 
-### The special theory of relativity
+### Special theory of relativity
 
 The special theory of relativity is concerned with motion in the absence of gravitational fields and the [general theory of relativity](https://en.wikipedia.org/wiki/General_relativity) with motion and its connection with [gravitation](https://en.wikipedia.org/wiki/Gravitation). Both quantum theory and the theory of relativity find applications in many areas of modern physics
 
