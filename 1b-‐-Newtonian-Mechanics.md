@@ -19,17 +19,8 @@ where
 
 `ma`, the body's mass 
 
-`m` cancels from both sides of the equation, leaving an acceleration that depends upon 
+`m` cancels from both sides of the equation, leaving an acceleration that depends upon `G`, `M`, and `r`, and  `r` can be taken to be constant. This particular value of acceleration is typically denoted `g`:
 
-`G`, 
-
-`M`, and 
-
-`r`, and 
-
-`r` can be taken to be constant. This particular value of acceleration is typically denoted 
-
-`g`:
 ![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-2.svg)
 
 ##  Uniform circular motion
