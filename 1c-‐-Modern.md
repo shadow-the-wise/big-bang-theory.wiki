@@ -8,7 +8,7 @@ Atomic and nuclear physics study matter on the smallest scale at which [chemical
 
 The physics of elementary particles is on an even smaller scale since it is concerned with the most basic units of matter; this branch of physics is also known as high-energy physics because of the extremely high energies necessary to produce many types of particles in [particle accelerators](https://en.wikipedia.org/wiki/Particle_accelerator). On this scale, ordinary, commonsensical notions of space, time, matter, and energy are no longer valid.
 
-## Classical mechanics an Quantum Theory
+## Classical mechanics and Quantum Theory
 
 The two chief theories of modern physics present a different picture of the concepts of space, time, and matter from that presented by classical physics. 
 
@@ -20,11 +20,11 @@ Classical mechanics approximates nature as continuous.
 
 quantum theory is concerned with the discrete nature of many phenomena at the atomic and subatomic level and with the complementary aspects of particles and waves in the description of such phenomena. 
 
-### Theory of relativity
+## Theory of relativity
 
 The theory of relativity is concerned with the description of phenomena that take place in a [frame of reference](https://en.wikipedia.org/wiki/Frame_of_reference) that is in motion with respect to an observer; 
 
-### Special theory of relativity
+## Special theory of relativity
 
 The special theory of relativity is concerned with motion in the absence of gravitational fields and the [general theory of relativity](https://en.wikipedia.org/wiki/General_relativity) with motion and its connection with [gravitation](https://en.wikipedia.org/wiki/Gravitation). Both quantum theory and the theory of relativity find applications in many areas of modern physics
 
