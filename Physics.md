@@ -7,6 +7,7 @@ The word physics comes from the [Latin](https://en.wikipedia.org/wiki/Latin) phy
 
 ## Classical
 
+Classical mechanics is a physical theory describing the motion of macroscopic objects, from projectiles to parts of machinery and [astronomical objects], such as [spacecraft], [planets], [stars], and [galaxies]. The "classical" in "classical mechanics" does not refer to [classical antiquity], as it might in, say, [classical architecture]. On the contrary, the development of classical mechanics involved [substantial change in the methods and philosophy] of physics. Instead, the qualifier distinguishes classical mechanics from physics developed after the revolutions of the early 20th century, which revealed limitations of classical mechanics.
 Isaac Newton discovered the laws of motion and universal gravitation
 Physics became a separate science when [early modern Europeans] used experimental and quantitative methods to discover what are now considered to be the laws of physics.
 
@@ -21,13 +22,11 @@ Classical physics is generally concerned with matter and energy on the normal sc
 
 The two chief theories of modern physics present a different picture of the concepts of space, time, and matter from that presented by classical physics. 
 
-### Classical mechanics 
+- Classical mechanics 
 
 Classical mechanics approximates nature as continuous.
 
-Classical mechanics is a physical theory describing the motion of macroscopic objects, from projectiles to parts of machinery and [astronomical objects], such as [spacecraft], [planets], [stars], and [galaxies]. The "classical" in "classical mechanics" does not refer to [classical antiquity], as it might in, say, [classical architecture]. On the contrary, the development of classical mechanics involved [substantial change in the methods and philosophy] of physics. Instead, the qualifier distinguishes classical mechanics from physics developed after the revolutions of the early 20th century, which revealed limitations of classical mechanics.
-
-### Quantum Theory
+- Quantum Theory
 
 quantum theory is concerned with the discrete nature of many phenomena at the atomic and subatomic level and with the complementary aspects of particles and waves in the description of such phenomena. 
 
