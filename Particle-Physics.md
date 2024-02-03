@@ -1,1 +1,1 @@
-![particle] (https://github.com/shadow-the-wise/big-bang-theory/blob/master/particle.jpeg)
+![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/particle.jpeg)
