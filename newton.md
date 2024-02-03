@@ -23,3 +23,11 @@ Newton's laws of motion are three laws that describe the relationship between th
     changes with time.
 
 3. If two bodies exert forces on each other, these forces have the same magnitude but opposite direction
+
+Every body continues in its state of rest, or of uniform motion in a straight line, unless it is compelled to change that state by forces impressed upon it.
+
+### Newton's first law 
+
+ The principle of [inertia](https://en.wikipedia.org/wiki/Inertia): the natural behavior of a body is to move in a straight line at constant speed. In the absence of outside influences, a body's motion preserves the status quo.
+
+The modern understanding of Newton's first law is that no [inertial observer](https://en.wikipedia.org/wiki/Inertial_observer) is privileged over any other. The concept of an inertial observer makes quantitative the everyday idea of feeling no effects of motion. For example, a person standing on the ground watching a train go past is an inertial observer. If the observer on the ground sees the train moving smoothly in a straight line at a constant speed, then a passenger sitting on the train will also be an inertial observer: the train passenger feels no motion. The principle expressed by Newton's first law is that there is no way to say which inertial observer is "really" moving and which is "really" standing still. One observer's state of rest is another observer's state of uniform motion in a straight line, and no experiment can deem either point of view to be correct or incorrect. There is no absolute standard of rest.
