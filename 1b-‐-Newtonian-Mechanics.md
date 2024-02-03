@@ -9,17 +9,7 @@ If a body falls from rest near the surface of the Earth, then in the absence of 
 
 where 
 
-`m` is the mass of the falling body, 
-
-`M` is the mass of the Earth, 
-
-`G` is Newton's constant, and 
-
-`r` is the distance from the center of the Earth to the body's location, which is very nearly the radius of the Earth. Setting this equal to 
-
-`ma`, the body's mass 
-
-`m` cancels from both sides of the equation, leaving an acceleration that depends upon `G`, `M`, and `r`, and  `r` can be taken to be constant. This particular value of acceleration is typically denoted `g`:
+`m` is the mass of the falling body, `M` is the mass of the Earth, `G` is Newton's constant, and `r` is the distance from the center of the Earth to the body's location, which is very nearly the radius of the Earth. Setting this equal to `ma`, the body's mass `m` cancels from both sides of the equation, leaving an acceleration that depends upon `G`, `M`, and `r`, and  `r` can be taken to be constant. This particular value of acceleration is typically denoted `g`:
 
 ![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-2.svg)
 
