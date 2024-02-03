@@ -41,3 +41,14 @@ Many [orbits](https://en.wikipedia.org/wiki/Orbit), such as that of the Moon aro
 Therefore, the mass of a body can be calculated from observations of another body orbiting around it. [Newton's cannonball](https://en.wikipedia.org/wiki/Newton%27s_cannonball) is a [thought experiment](https://en.wikipedia.org/wiki/Thought_experiment) that interpolates between projectile motion and uniform circular motion. A cannonball that is lobbed weakly off the edge of a tall cliff will hit the ground in the same amount of time as if it were dropped from rest, because the force of gravity only affects the cannonball's momentum in the downward direction, and its effect is not diminished by horizontal movement. If the cannonball is launched with a greater initial horizontal velocity, then it will travel farther before it hits the ground, but it will still hit the ground in the same amount of time. However, if the cannonball is launched with an even larger initial velocity, then the curvature of the Earth becomes significant: the ground itself will curve away from the falling cannonball. A very fast cannonball will fall away from the inertial straight-line trajectory at the same rate that the Earth curves away beneath it; in other words, it will be in orbit (imagining that it is not slowed by air resistance or obstacles).
 
 ## Harmonic motion
+
+Consider a body of mass `m` able to move along the `x` axis, and suppose an equilibrium point exists at the position = `x=0`. That is, at 
+= `x=0`, the net force upon the body is the zero vector, and by Newton's second law, the body will not accelerate. If the force upon the body is proportional to the displacement from the equilibrium point, and directed to the equilibrium point, then the body will perform [simple harmonic motion](https://en.wikipedia.org/wiki/Simple_harmonic_motion). Writing the force as `F= -kx`, Newton's second law becomes.
+
+
+This differential equation has the solution
+
+
+where the frequency `w` is equal to and the constants `A` and `B` can be calculated knowing, for example, the position and velocity the body has at a given time, like `t` = `0`
+
+One reason that the harmonic oscillator is a conceptually important example is that it is good approximation for many systems near a stable mechanical equilibrium. For example, a [pendulum](https://en.wikipedia.org/wiki/Pendulum) has a stable equilibrium in the vertical position: if motionless there, it will remain there, and if pushed slightly, it will swing back and forth. Neglecting air resistance and friction in the pivot, the force upon the pendulum is gravity, and Newton's second law becomes
