@@ -1,4 +1,4 @@
-Modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale. For 
+Modern physics is concerned with the behavior of matter and energy under extreme conditions or on a very large or very small scale.
 
 ## atomic and nuclear
 
