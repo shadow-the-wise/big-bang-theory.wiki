@@ -11,8 +11,6 @@ where `m` is the mass of the falling body, `M` is the mass of the Earth, `G` is 
 
 ![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-2.svg)
 
-<img src=“https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-2.svg“ alt=“descriptive text” background-color=”white” />
-
 ##  Circular motion
 
 When a body is in uniform circular motion, the force on it changes the direction of its motion but not its speed. For a body moving in a circle of radius 
