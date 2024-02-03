@@ -39,6 +39,7 @@ The theory of relativity is concerned with the description of phenomena that tak
 
 The special theory of relativity is concerned with motion in the absence of gravitational fields and the [general theory of relativity](https://en.wikipedia.org/wiki/General_relativity) with motion and its connection with [gravitation](https://en.wikipedia.org/wiki/Gravitation). Both quantum theory and the theory of relativity find applications in many areas of modern physics
 
+### Bginings
 
 [Modern physics](https://en.wikipedia.org/wiki/Modern_physics) began in the early 20th century with the work of [Max Planck](https://en.wikipedia.org/wiki/Max_Planck) in quantum theory and [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein)'s theory of relativity. Both of these theories came about due to inaccuracies in classical mechanics in certain situations. [Classical mechanics](https://en.wikipedia.org/wiki/Classical_mechanics) predicted that the [speed of light](https://en.wikipedia.org/wiki/Speed_of_light) depends on the motion of the observer, which could not be resolved with the constant speed predicted by [Maxwell's equations](https://en.wikipedia.org/wiki/Maxwell%27s_equations) of electromagnetism. This discrepancy was corrected by Einstein's theory of [special relativity](https://en.wikipedia.org/wiki/Special_relativity), which replaced classical mechanics for fast-moving bodies and allowed for a constant speed of light.
 
