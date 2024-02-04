@@ -13,13 +13,7 @@ where `m` is the mass of the falling body, `M` is the mass of the Earth, `G` is 
 
 ##  Circular motion
 
-When a body is in uniform circular motion, the force on it changes the direction of its motion but not its speed. For a body moving in a circle of radius 
-
-`r` at a constant speed 
-
-`v` its acceleration has a magnitude
-
-and is directed toward the center of the circle. The force required to sustain this acceleration, called the [centripetal force](https://en.wikipedia.org/wiki/Centripetal_force), is therefore also directed toward the center of the circle and has magnitude 
+When a body is in uniform circular motion, the force on it changes the direction of its motion but not its speed. For a body moving in a circle of radius `r` at a constant speed `v` its acceleration has a magnitude and is directed toward the center of the circle. The force required to sustain this acceleration, called the [centripetal force](https://en.wikipedia.org/wiki/Centripetal_force), is therefore also directed toward the center of the circle and has magnitude 
 
 ![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-2.svg)
 
