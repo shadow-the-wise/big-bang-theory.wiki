@@ -3,7 +3,7 @@ The study of the behavior of massive bodies using Newton's laws is known as Newt
 
 ## Accelerated motion
 
-If a body falls from rest near the surface of the Earth, then in the absence of air resistance, it will accelerate at a constant rate. This is known as [free fall](https://en.wikipedia.org/wiki/Free_fall). The speed attained during free fall is proportional to the elapsed time, and the distance traveled is proportional to the square of the elapsed time.[[33]](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion#cite_note-43) Importantly, the acceleration is the same for all bodies, independently of their mass. This follows from combining Newton's second law of motion with his [law of universal gravitation](https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation). The latter states that the magnitude of the gravitational force from the Earth upon the body is
+If a body falls from rest near the surface of the Earth, then in the absence of air resistance, it will accelerate at a constant rate. This is known as [free fall](https://en.wikipedia.org/wiki/Free_fall). The speed attained during free fall is proportional to the elapsed time, and the distance traveled is proportional to the square of the elapsed time. Importantly, the acceleration is the same for all bodies, independently of their mass. This follows from combining Newton's second law of motion with his [law of universal gravitation](https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation). The latter states that the magnitude of the gravitational force from the Earth upon the body is
 
 ![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion.svg)
 
