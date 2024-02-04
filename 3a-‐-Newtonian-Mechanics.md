@@ -44,7 +44,7 @@ One reason that the harmonic oscillator is a conceptually important example is t
 
 ![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-03.svg)
 
-where `L` is the length of the pendulum and `θ` is its angle from the vertical. When the angle `θ is small, the [sine](https://en.wikipedia.org/wiki/Sine_and_cosine) of `θ is nearly equal to `θ` [Taylor serie](https://en.wikipedia.org/wiki/Taylor_series)), and so this expression simplifies to the equation for a simple harmonic oscillator with frequency 
+where `L` is the length of the pendulum and `θ` is its angle from the vertical. When the angle `θ is small, the of `θ is nearly equal to `θ` [Taylor serie](https://en.wikipedia.org/wiki/Taylor_series)), and so this expression simplifies to the equation for a simple harmonic oscillator with frequency 
 
 ![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-04.svg)
 
