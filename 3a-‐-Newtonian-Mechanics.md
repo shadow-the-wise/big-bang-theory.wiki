@@ -48,4 +48,4 @@ where `L` is the length of the pendulum and `θ` is its angle from the vertical.
 
 ![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-04.svg)
 
-A harmonic oscillator can be damped, often by friction or viscous drag, in which case energy bleeds out of the oscillator and the amplitude of the oscillations decreases over time. Also, a harmonic oscillator can be driven by an applied force, which can lead to the phenomenon of [resonance](https://en.wikipedia.org/wiki/Resonance).[[40]](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion#cite_note-52)
+A harmonic oscillator can be damped, often by friction or viscous drag, in which case energy bleeds out of the oscillator and the amplitude of the oscillations decreases over time. Also, a harmonic oscillator can be driven by an applied force, which can lead to the phenomenon of [resonance](https://en.wikipedia.org/wiki/Resonance).
