@@ -15,7 +15,7 @@ where `m` is the mass of the falling body, `M` is the mass of the Earth, `G` is 
 
 When a body is in uniform circular motion, the force on it changes the direction of its motion but not its speed. For a body moving in a circle of radius `r` at a constant speed `v` its acceleration has a magnitude and is directed toward the center of the circle. The force required to sustain this acceleration, called the [centripetal force](https://en.wikipedia.org/wiki/Centripetal_force), is therefore also directed toward the center of the circle and has magnitude 
 
-![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/accelerated-motion-2.svg)
+![particle](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/circular-motion.svg)
 
 
 Many [orbits](https://en.wikipedia.org/wiki/Orbit), such as that of the Moon around the Earth, can be approximated by uniform circular motion. In such cases, the centripetal force is gravity, and by Newton's law of universal gravitation has magnitude `GMm/r2`, where `M` is the mass of the larger body being orbited. 
@@ -44,7 +44,7 @@ One reason that the harmonic oscillator is a conceptually important example is t
 
 ![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-03.svg)
 
-where `L` is the length of the pendulum and `θ` is its angle from the vertical. When the angle `θ is small, the of `θ is nearly equal to `θ` [Taylor serie](https://en.wikipedia.org/wiki/Taylor_series)), and so this expression simplifies to the equation for a simple harmonic oscillator with frequency 
+where `L` is the length of the pendulum and `θ` is its angle from the vertical. When the angle `θ` is small, the of `θ` is nearly equal to `θ` [Taylor serie](https://en.wikipedia.org/wiki/Taylor_series)), and so this expression simplifies to the equation for a simple harmonic oscillator with frequency 
 
 ![newton](https://github.com/shadow-the-wise/big-bang-theory/blob/master/images/Harmonic-motion-04.svg)
 
